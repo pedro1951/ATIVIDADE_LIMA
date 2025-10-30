@@ -1,49 +1,40 @@
-
-
- :root {
-    --cor-primaria-azul: #00d41c; 
-    --cor-clara: #ffffff;
-    --cor-cinza-texto: #1b1a1a;
-    --cor-cinza-clara: #f40f0f;
-    --cor-link: #00ff22;
+:root {
+    --verde-principal: #4CAF50;  
+    --verde-claro: #E8F5E9;       
+    --branco: #ffffff;
+    --cinza-escuro: #333333;   
+    --cinza-borda: #ccc;       
 }
-
-
 * {
     margin: 0;
     padding: 0;
-    box-sizing: border-box;
-    font-family: -apple-system, blinkmacsystemfont, "segoe ui", roboto, "helvetica neue", arial, sans-serif;
+    box-sizing: border-box; 
+    font-family: sans-serif;
 }
 
 body {
-    background-color: var(--cor-cinza-clara);
+    background-color: var(--verde-claro);
     display: flex;
-    justify-content: center;
-    align-items: center;
+    justify-content: center; 
+    align-items: center;     
     min-height: 100vh;
     padding: 20px;
 }
 
-
-
 .main-container {
-    display: flex;
-    max-width: 1100px; 
+    display: flex; 
+    max-width: 900px;
     width: 100%;
-    border-radius: 12px;
-    overflow: hidden; 
-    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
 }
-
-
- 
 
 .coluna-boas-vindas {
     flex: 1; 
-    background: linear-gradient(135deg, var(--cor-primaria-azul) 0%, #0097a7 100%); /* gradiente azul */
-    color: var(--cor-clara);
-    padding: 60px 40px;
+    background: linear-gradient(135deg, var(--verde-principal) 0%, #81C784 100%);
+    color: var(--branco);
+    padding: 40px 30px;
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -52,168 +43,135 @@ body {
 }
 
 .logo {
-    display: flex;
-    align-items: center;
-    font-size: 24px;
+    font-size: 20px;
     font-weight: bold;
-    margin-bottom: 50px;
+    margin-bottom: 30px;
 }
 
 .logo .ponto {
-    width: 10px;
-    height: 10px;
-    background-color: var(--cor-clara);
-    border-radius: 50%;
-    margin-right: 5px;
-    box-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
+    display: none; 
 }
 
 .coluna-boas-vindas h1 {
-    font-size: 2.2em;
-    margin-bottom: 20px;
-    line-height: 1.3;
+    font-size: 1.8em;
+    margin-bottom: 15px;
 }
 
 .coluna-boas-vindas p {
-    font-size: 1em;
-    opacity: 0.9;
+    font-size: 0.9em;
 }
-
-
-
 .coluna-formulario {
     flex: 1; 
-    background-color: var(--cor-clara);
-    padding: 50px;
+    background-color: var(--branco);
+    padding: 40px 30px;
 }
 
 .cabecalho-form h2 {
-    font-size: 1.8em;
-    color: #333;
+    font-size: 1.5em;
+    color: var(--cinza-escuro);
     margin-bottom: 5px;
 }
 
 .cabecalho-form p {
     font-size: 0.9em;
-    color: var(--cor-cinza-texto);
-    margin-bottom: 30px;
+    color: #666;
+    margin-bottom: 25px;
 }
 
 .cabecalho-form a {
-    color: var(--cor-link);
+    color: var(--verde-principal);
     text-decoration: none;
-    font-weight: 600;
+    font-weight: bold;
 }
+
 
 
 .grupo-campos {
-    border: none;
-    padding: 0;
-    margin-bottom: 30px;
-}
-
-.titulo-grupo {
-    font-size: 0.85em;
-    color: #777;
-    text-transform: uppercase;
-    margin-bottom: 15px;
-    font-weight: 600;
-    letter-spacing: 0.5px;
-}
-
-
- 
-.linha-campos {
-    display: flex;
-    gap: 20px; 
     margin-bottom: 20px;
 }
 
+.titulo-grupo {
+    font-size: 0.9em;
+    color: #777;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+.linha-campos {
+    display: flex;
+    gap: 15px; 
+    margin-bottom: 15px;
+}
+
 .campo-grupo {
-    flex: 1; 
+    flex: 1;
     display: flex;
     flex-direction: column;
 }
 
 .campo-grupo label {
-    font-size: 0.9em;
-    color: #444;
+    font-size: 0.85em;
+    color: var(--cinza-escuro);
     margin-bottom: 5px;
-    font-weight: 500;
 }
 
 .campo-grupo input,
 .campo-grupo select {
     width: 100%;
     padding: 10px;
-    border: 1px solid #ddd;
+    border: 1px solid var(--cinza-borda);
     border-radius: 4px;
-    font-size: 1em;
-    color: #333;
-    background-color: #f9f9f9;
+    font-size: 0.9em;
+    color: var(--cinza-escuro);
+    background-color: var(--branco);
     transition: border-color 0.3s;
 }
 
 .campo-grupo input:focus,
 .campo-grupo select:focus {
-    border-color: var(--cor-primaria-azul);
+    border-color: var(--verde-principal); 
     outline: none;
-    background-color: var(--cor-clara);
 }
 
 .campo-grupo input::placeholder {
     color: #aaa;
-    font-style: italic;
 }
 
 .btn-cadastro {
     width: 100%;
-    padding: 15px;
-    background-color: var(--cor-primaria-azul);
-    color: var(--cor-clara);
+    padding: 12px;
+    background-color: var(--verde-principal);
+    color: var(--branco);
     border: none;
     border-radius: 4px;
-    font-size: 1.1em;
+    font-size: 1em;
     font-weight: bold;
     cursor: pointer;
     transition: background-color 0.3s;
-    margin-top: 20px;
+    margin-top: 15px;
 }
 
 .btn-cadastro:hover {
-    background-color: #008c9e;
+    background-color: #388E3C; 
 }
-
-
-@media (max-width: 800px) {
+@media (max-width: 768px) {
     .main-container {
         flex-direction: column; 
         max-width: 100%;
-        border-radius: 0;
     }
-
     .coluna-boas-vindas {
-        min-height: 250px;
-        padding: 40px 30px;
-        justify-content: flex-start;
-        text-align: left;
-    }
-
-    .coluna-formulario {
+        min-height: 200px;
         padding: 30px 20px;
     }
-
-    .logo {
-        margin-bottom: 20px;
-    }
-
-    .coluna-boas-vindas h1 {
-        font-size: 1.5em;
-    }
-
-    
+    .coluna-formulario {
+        padding: 30px 20px;
+    }    
     .linha-campos {
         flex-direction: column;
         gap: 10px;
+    }
+    .coluna-boas-vindas h1 {
+        font-size: 1.5em; 
     }
 }

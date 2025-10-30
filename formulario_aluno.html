@@ -15,16 +15,16 @@
         <div class="coluna-boas-vindas">
             <div class="logo">
                 <span class="ponto"></span>
-                <span class="texto">consultório</span>
+                <span class="texto">formulario</span>
             </div>
             <h1>bem-vindo, seu cadastro esta a apenas um clique</h1>
-            <p>informe seus dados ao lado e desfrute da melhor do gerenciamento.</p>
+            <p>informe seus dados ao lado.</p>
         </div>
 
         <div class="coluna-formulario">
             <div class="cabecalho-form">
                 <h2>cadastro</h2>
-                <p>ja tem uma conta? <a href="#">entre aqui</a></p>
+                <p>ja tem uma conta <a href="#">entre aqui</a></p>
             </div>
 
             <form action="#" method="post">
@@ -44,37 +44,32 @@
                                 pattern="\d{3}\.?\d{3}\.?\d{3}-?\d{2}">
                         </div>
                     </div>
-
                     <div class="linha-campos">
                         <div class="campo-grupo">
-                            <label for="email">e-mail</label>
+                            <label for="email">email</label>
                             <input type="email" id="email" name="email" placeholder="informe o seu e-mail" required>
                         </div>
                         <div class="campo-grupo">
                             <label for="senha">senha</label>
-                            <input type="password" id="senha" name="senha" placeholder="••••••••" required
-                                minlength="6">
+                            <input type="password" id="senha" name="senha" placeholder="••••••" required minlength="6">
                         </div>
                     </div>
                 </fieldset>
-
-
                 <fieldset class="grupo-campos">
-                    <legend class="titulo-grupo">dados profissionais</legend>
-
+                    <legend class="titulo-grupo">dados complementais</legend>
                     <div class="linha-campos">
                         <div class="campo-grupo">
-                            <label for="sigla_conselho">sigla do conselho</label>
-                            <select id="sigla_conselho" name="sigla_conselho">
-                                <option value="" selected disabled>selecione ou digite a gênero </option>
-                                <option value="crm">masculino</option>
-                                <option value="cro">femenino</option>
+                            <label for="sigla_conselho">qual e o seu sexo</label>
+                            <input type="radio" name="genero" value="masculino">
+<label for="masculino">masculino</label>
+<input type="radio" name="genero" value="femenino">
+<label for="femenino">feminino</label>
                             </select>
                         </div>
                         <div class="campo-grupo">
                             <label for="estado">estado</label>
                             <select id="estado" name="estado" required>
-                                <option value="" disabled selected>selecione ou digite o estado</option>
+                                <option value="" disabled selected>selecione o estado</option>
                                 <option value="sp">sp</option>
                                 <option value="rj">rj</option>
                                 <option value="mg">mg</option>
@@ -82,28 +77,18 @@
                             </select>
                         </div>
                     </div>
-
                     <div class="linha-campos">
                         <div class="campo-grupo">
-                            <label for="numero_conselho">número do conselho</label>
+                            <label for="numero_conselho">número de telefone</label>
                             <input type="text" id="numero_conselho" name="numero_conselho"
                                 placeholder="informe o seu número do conselho">
                         </div>
-                        <div class="campo-grupo">
-                            <label for="especialidade">especialidade</label>
-                            <input type="text" id="especialidade" name="especialidade"
-                                placeholder="informe a sua especialidade">
-                        </div>
                     </div>
                 </fieldset>
-
                 <button type="submit" class="btn-cadastro">cadastrar</button>
-
             </form>
         </div>
-
     </div>
-
 </body>
 
 </html>
