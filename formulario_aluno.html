@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>cadastro de alunos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="main-container">
+
+        <div class="coluna-boas-vindas">
+            <div class="logo">
+                <span class="ponto"></span>
+                <span class="texto">consultório</span>
+            </div>
+            <h1>bem-vindo, seu cadastro esta a apenas um clique</h1>
+            <p>informe seus dados ao lado e desfrute da melhor do gerenciamento.</p>
+        </div>
+
+        <div class="coluna-formulario">
+            <div class="cabecalho-form">
+                <h2>cadastro</h2>
+                <p>ja tem uma conta? <a href="#">entre aqui</a></p>
+            </div>
+
+            <form action="#" method="post">
+
+                <fieldset class="grupo-campos">
+                    <legend class="titulo-grupo">dados pessoais</legend>
+
+                    <div class="linha-campos">
+                        <div class="campo-grupo">
+                            <label for="nome">nome</label>
+                            <input type="text" id="nome" name="nome" placeholder="informe seu nome completo" required
+                                minlength="2">
+                        </div>
+                        <div class="campo-grupo">
+                            <label for="cpf">cpf</label>
+                            <input type="text" id="cpf" name="cpf" placeholder="informe os números do seu cpf" required
+                                pattern="\d{3}\.?\d{3}\.?\d{3}-?\d{2}">
+                        </div>
+                    </div>
+
+                    <div class="linha-campos">
+                        <div class="campo-grupo">
+                            <label for="email">e-mail</label>
+                            <input type="email" id="email" name="email" placeholder="informe o seu e-mail" required>
+                        </div>
+                        <div class="campo-grupo">
+                            <label for="senha">senha</label>
+                            <input type="password" id="senha" name="senha" placeholder="••••••••" required
+                                minlength="6">
+                        </div>
+                    </div>
+                </fieldset>
+
+
+                <fieldset class="grupo-campos">
+                    <legend class="titulo-grupo">dados profissionais</legend>
+
+                    <div class="linha-campos">
+                        <div class="campo-grupo">
+                            <label for="sigla_conselho">sigla do conselho</label>
+                            <select id="sigla_conselho" name="sigla_conselho">
+                                <option value="" selected disabled>selecione ou digite a gênero </option>
+                                <option value="crm">masculino</option>
+                                <option value="cro">femenino</option>
+                            </select>
+                        </div>
+                        <div class="campo-grupo">
+                            <label for="estado">estado</label>
+                            <select id="estado" name="estado" required>
+                                <option value="" disabled selected>selecione ou digite o estado</option>
+                                <option value="sp">sp</option>
+                                <option value="rj">rj</option>
+                                <option value="mg">mg</option>
+                                <option value="pr">pr</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="linha-campos">
+                        <div class="campo-grupo">
+                            <label for="numero_conselho">número do conselho</label>
+                            <input type="text" id="numero_conselho" name="numero_conselho"
+                                placeholder="informe o seu número do conselho">
+                        </div>
+                        <div class="campo-grupo">
+                            <label for="especialidade">especialidade</label>
+                            <input type="text" id="especialidade" name="especialidade"
+                                placeholder="informe a sua especialidade">
+                        </div>
+                    </div>
+                </fieldset>
+
+                <button type="submit" class="btn-cadastro">cadastrar</button>
+
+            </form>
+        </div>
+
+    </div>
+
+</body>
+
+</html>
